@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna saat item aktif (checked) -->
+    <item android:state_checked="true" android:color="@color/colorAccent" />
+
+    <!-- Warna default saat item tidak aktif -->
+    <item android:color="@color/textSecondary" />
+</selector>

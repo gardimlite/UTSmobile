@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- New Color Palette -->
+    <color name="colorPrimary">#ff5252</color>
+    <color name="colorPrimaryDark">#ff5252</color>
+    <color name="colorAccent">#ff5252</color>
+
+    <!-- App Colors -->
+    <color name="appBackground">#f7f1e3</color>
+    <color name="surfaceBackground">#f7f1e3</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#404040</color>
+
+    <!-- Accent Colors -->
+    <color name="accent2">#ff793f</color>
+    <color name="accent3">#34ace0</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

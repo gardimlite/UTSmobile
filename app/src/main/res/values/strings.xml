@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">UTSmobile</string>
+
+        <!-- Tambahkan ini -->
+        <string-array name="program_studi_array">
+            <item>Teknik Informatika</item>
+            <item>Sistem Informasi</item>
+            <item>Manajemen</item>
+            <item>Akuntansi</item>
+            <item>Desain Komunikasi Visual</item>
+        </string-array>
+        </resources>
